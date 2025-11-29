@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stoppuhr</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#0e702d" />
+  </head>
+  <body>
+    <div class="time">
+      <span id="hours">00</span>
+      <span>:</span>
+      <span id="minutes">00</span>
+      <span>:</span>
+      <span id="seconds">00</span>
+      <span>:</span>
+      <span id="hundredths">00</span>
+    </div>
+
+    <ul id="rounds-list"></ul>
+
+    <div class="button-bar">
+      <button id="start">Start</button>
+      <button id="round" disabled>Runde</button>
+      <button id="stop">Stopp</button>
+      <button id="reset">Zurücksetzen</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
